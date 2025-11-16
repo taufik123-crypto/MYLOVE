@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Kamu, Sayangku ❤️</title>
+    <style>
+        /* Semua kode CSS dari sebelumnya */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            padding: 20px;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* ... (CSS lengkap sama seperti sebelumnya) ... */
+    </style>
+</head>
+<body>
+    <div class="floating-hearts" id="floatingHearts"></div>
+    
+    <!-- Section Pertanyaan -->
+    <div class="container" id="questionSection">
+        <h1>Hai Sayangku! ❤️</h1>
+        <p>Aku punya beberapa pertanyaan untuk kamu...</p>
+        
+        <div class="question-container">
+            <div class="question" id="currentQuestion">Kamu kangen aku nggak?</div>
+            
+            <div class="btn-container">
+                <button class="btn btn-yes" onclick="answerQuestion(true)">Iyaaa</button>
+                <button class="btn btn-no" onmouseover="moveNoButton()" onclick="answerQuestion(false)">Nggak</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Section Foto Kenangan -->
+    <div class="container hidden" id="photoSection">
+        <h1>Kenangan Indah Kita ❤️</h1>
+        <p>Ini beberapa momen berharga yang kita lalui bersama...</p>
+        
+        <div class="photo-gallery">
+            <!-- Ganti dengan foto asli Anda -->
+            <div class="photo-frame">
+                <img src="https://via.placeholder.com/200x200/ff6b6b/white?text=Foto+Kita" 
+                     alt="Foto Kenangan 1" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            <div class="photo-frame">
+                <img src="https://via.placeholder.com/200x200/4ecdc4/white?text=Momen+Bahagia" 
+                     alt="Foto Kenangan 2" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            <div class="photo-frame">
+                <img src="https://via.placeholder.com/200x200/45b7d1/white?text=Date+Night" 
+                     alt="Foto Kenangan 3" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            <div class="photo-frame">
+                <img src="https://via.placeholder.com/200x200/96ceb4/white?text=Liburan" 
+                     alt="Foto Kenangan 4" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            <div class="photo-frame">
+                <img src="https://via.placeholder.com/200x200/feca57/white?text=Selfie+Kita" 
+                     alt="Foto Kenangan 5" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            <div class="photo-frame">
+                <img src="https://via.placeholder.com/200x200/ff9ff3/white?text=Momen+Spesial" 
+                     alt="Foto Kenangan 6" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+        </div>
+        
+        <div class="message">
+            "Setiap momen bersamamu adalah kenangan terindah yang selalu ingin kurelakan."
+        </div>
+        
+        <button class="btn btn-yes" onclick="showMusicSection()">Lanjut</button>
+    </div>
+    
+    <!-- Section Musik dan Pesan Romantis -->
+    <div class="container hidden" id="musicSection">
+        <h1>Untuk Kamu, Cintaku <span class="heart">❤️</span></h1>
+        
+        <div class="music-player">
+            <h2>Lagu Favorit Kita</h2>
+            <p><em>"Perfect - Ed Sheeran"</em></p>
+            <!-- Ganti dengan link lagu favorit Anda -->
+            <audio id="loveSong" controls autoplay loop>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+                Browser Anda tidak mendukung elemen audio.
+            </audio>
+            <p><small>Note: Ganti link audio dengan lagu favorit kalian</small></p>
+        </div>
+        
+        <div class="final-message">
+            <p>Setiap detik bersamamu adalah anugerah terindah dalam hidupku.</p>
+            <p>Kamu membuat hari-hariku lebih cerah dan penuh makna.</p>
+            <p>Aku bersyukur memiliki seseorang sepertimu dalam hidupku.</p>
+        </div>
+        
+        <div class="love-letter">
+            <h2>Surat Cinta Untukmu</h2>
+            <p>Sayangku,</p>
+            <p>Setiap kali aku memikirkanmu, hatiku dipenuhi dengan kebahagiaan. Kamu adalah alasan di balik senyumanku, sumber kekuatanku, dan cahaya dalam hidupku.</p>
+            <p>Aku tidak pernah membayangkan akan menemukan seseorang yang begitu sempurna seperti kamu. Kamu memahami aku lebih dari siapa pun, menerima aku apa adanya, dan membuatku ingin menjadi pribadi yang lebih baik setiap harinya.</p>
+            <p>Terima kasih sudah menjadi bagian dari hidupku. Aku berjanji akan selalu menyayangimu, menghargaimu, dan membuatmu bahagia selamanya.</p>
+            <p class="signature">Dengan cinta,<br>Yang selalu menyayangimu</p>
+        </div>
+        
+        <div class="message">
+            "Aku mencintaimu bukan hanya karena siapa dirimu, tapi karena siapa diriku ketika bersamamu."
+        </div>
+    </div>
+
+    <script>
+        // Pertanyaan-pertanyaan
+        const questions = [
+            "Kamu kangen aku nggak?",
+            "Kamu sayang aku nggak?",
+            "Kamu mau sama aku selamanya?",
+            "Aku adalah pacar terbaik kamu?",
+            "Kamu nggak akan ninggalin aku?"
+        ];
+        
+        let currentQuestionIndex = 0;
+        
+        // Fungsi untuk menjawab pertanyaan
+        function answerQuestion(answer) {
+            if (answer) {
+                // Jika jawabannya "Iya"
+                currentQuestionIndex++;
+                
+                if (currentQuestionIndex < questions.length) {
+                    // Tampilkan pertanyaan berikutnya
+                    document.getElementById('currentQuestion').textContent = questions[currentQuestionIndex];
+                } else {
+                    // Jika semua pertanyaan sudah dijawab, lanjut ke section foto
+                    document.getElementById('questionSection').classList.add('hidden');
+                    document.getElementById('photoSection').classList.remove('hidden');
+                    createFloatingHearts();
+                }
+            } else {
+                // Jika jawabannya "Tidak", pindahkan tombol "Tidak"
+                moveNoButton();
+            }
+        }
+        
+        // Fungsi untuk memindahkan tombol "Tidak"
+        function moveNoButton() {
+            const noButton = document.querySelector('.btn-no');
+            const container = document.querySelector('.btn-container');
+            const containerRect = container.getBoundingClientRect();
+            
+            // Posisi acak dalam container
+            const randomX = Math.random() * (containerRect.width - noButton.offsetWidth);
+            const randomY = Math.random() * (containerRect.height - noButton.offsetHeight);
+            
+            noButton.style.position = 'absolute';
+            noButton.style.left = `${randomX}px`;
+            noButton.style.top = `${randomY}px`;
+        }
+        
+        // Fungsi untuk menampilkan section musik
+        function showMusicSection() {
+            document.getElementById('photoSection').classList.add('hidden');
+            document.getElementById('musicSection').classList.remove('hidden');
+            
+            // Otomatis memutar musik
+            const audio = document.getElementById('loveSong');
+            audio.play().catch(e => {
+                console.log("Autoplay diblokir, pengguna harus berinteraksi terlebih dahulu");
+            });
+        }
+        
+        // Fungsi untuk membuat hati yang mengambang
+        function createFloatingHearts() {
+            const floatingHearts = document.getElementById('floatingHearts');
+            const heartCount = 20;
+            
+            for (let i = 0; i < heartCount; i++) {
+                const heart = document.createElement('div');
+                heart.classList.add('heart-float');
+                heart.innerHTML = '❤️';
+                heart.style.left = `${Math.random() * 100}%`;
+                heart.style.animationDelay = `${Math.random() * 5}s`;
+                floatingHearts.appendChild(heart);
+            }
+        }
+        
+        // Membuat hati mengambang saat halaman dimuat
+        window.onload = function() {
+            createFloatingHearts();
+        };
+    </script>
+</body>
+</html>
